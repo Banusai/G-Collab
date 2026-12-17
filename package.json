@@ -1,0 +1,21 @@
+{
+  "name": "g-collab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "G-Collab - Campus Collaboration Platform (MERN)",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:frontend": "npm --workspace frontend run dev",
+    "build": "npm run build --workspace frontend && npm run build --workspace backend",
+    "lint": "npm run lint --workspace frontend && npm run lint --workspace backend",
+    "test": "npm test --workspace frontend && npm test --workspace backend"
+  },
+  "devDependencies": {
+    "lerna": "^8.0.0",
+    "concurrently": "^8.0.0"
+  }
+}
